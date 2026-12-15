@@ -1,5 +1,10 @@
 # Airbnb Price Prediction for New Hosts
 
+## Video
+
+[Watch the 3-minute brief](https://youtu.be/6hqbQOG_Ljg) 
+
+ 
 Predicting nightly Airbnb prices in Boston using only what a new host
 knows before their first booking, with an honest price range.
 
